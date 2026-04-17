@@ -1,0 +1,41 @@
+.form
+{
+    height: 40px;
+    width: 15vw;
+}
+
+.login_div
+{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    height: 30vh;
+}
+
+.login_section
+{
+    display: flex;
+    justify-content: space-between;
+}
+
+.entrar
+{
+    background-color: lightgreen;
+    color: black;
+    border-style: solid;
+    border-color: black
+}
+
+.sair
+{
+    background-color: red;
+    border-style: solid;
+    border-color: black
+}
+
+.criar{
+    background-color: lightblue;
+    color: black;
+    border-style: solid;
+    border-color: black
+}

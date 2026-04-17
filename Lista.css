@@ -1,0 +1,5 @@
+.lista_elem
+{
+    display: flex;
+    justify-content: space-between;
+}
